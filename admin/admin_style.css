@@ -1,0 +1,23 @@
+/* admin_style.css */
+
+body {
+    background-color: #f4f6f9;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Push the main content to the right to make room for the fixed sidebar */
+.main-content {
+    margin-left: 260px; /* Matches the sidebar width */
+    padding: 30px;
+    transition: all 0.3s;
+}
+
+/* Optional: Make the active link look even better */
+.nav-pills .nav-link.active, .nav-pills .show > .nav-link {
+    background-color: #0d6efd; /* Bootstrap Primary Blue */
+    font-weight: 600;
+}
+
+.nav-link:hover {
+    background-color: rgba(255,255,255,0.1); /* Subtle hover effect */
+}
